@@ -1,11 +1,15 @@
+
 ## HTML
     * GET / StaticPagesController#root
 
 ## API Endpoints
 ### users
-    * GET / api / users - returns the user information for the User Search feature
-        * GET / api / users /: user_id - user's show page (profile)
-            * POST / api / users - sign up
+ * GET / api / users - returns the user information for the User Search feature
+ * GET / api / users /: user_id - user's show page (profile)
+ * POST / api / users - sign up
+ * PATCH / api / reviews /:id - edit a review
+ * DELETE / api / reviews /:id - remove a review
+
 
 ## lessons 
     * GET / api / lessons returns relevant lessons (filtered by data / params)
