@@ -11,10 +11,10 @@ Modules include videos, homework, and flash cards. After completing a module stu
 ### 3. Videos / Modules
 * Logged in users can create lessons ("camp leaders") and/or sign up for courses ("campers")
 
-### 4. Scheduling
+### 4. Schedules
 * Logged in users can create schedules 
 
-### 5. Search and/or dropdown to find teachers/students
+### 5. Search and/or dropdown to find tutors/students
 
 ### 6. Reviews 
 * Logged in users can write reviews on tutors (camp leaders)
