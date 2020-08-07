@@ -2,4 +2,5 @@ Welcome to the CAMP wiki!
 
 ## **CAMP Design Documents**
 
-[MVP List](https://github.com/okj203/CAMP/wiki/MVP-List)
+* [MVP List](https://github.com/okj203/CAMP/wiki/MVP-List)
+* [Sample State](https://github.com/okj203/CAMP/wiki/Sample-State)
