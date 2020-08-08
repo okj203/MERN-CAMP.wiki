@@ -8,7 +8,7 @@ Modules include videos, homework, and flash cards. After completing a module stu
 * Users can preview the site with the demo account
 * Certain features are restricted without logging in
 
-### 3. Videos / Modules
+### 3. Lessons (modules & videos)
 * Logged in users can create lessons ("camp leaders") and/or sign up for courses ("campers")
 
 ### 4. Schedules
