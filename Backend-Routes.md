@@ -6,8 +6,8 @@
  * GET / api / users - returns the user information for the User Search feature
  * GET / api / users /: user_id - user's show page (profile)
  * POST / api / users - sign up
- * PATCH / api / reviews /:id - edit a review
- * DELETE / api / reviews /:id - remove a review
+ * PATCH / api / users /:id - edit a user profile
+ * DELETE / api / users /:id - remove a user account
 
 
 ## lessons 
@@ -20,6 +20,8 @@
 ## schedules
  * GET / api / schedules - show all schedules of a user
  * GET / api / schedules /:id - show a schedule
+ * POST / api / schedules - creates a schedule
+ * PATCH / api / schedules /:id - edit a schedule
  * DELETE / api / schedules /:id - delete (cancel) a schedule
 
 ## reviews
