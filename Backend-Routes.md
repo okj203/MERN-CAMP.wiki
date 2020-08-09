@@ -13,9 +13,6 @@
 ## lessons 
  * GET / api / lessons returns relevant lessons (filtered by data / params)
  * GET / api / lessons /:id - returns a lesson
- * POST / api / lessons - creates a lesson
- * PATCH / api / lessons /:id - edit a lesson
- * DELETE / api / lessons /:id - remove a lesson
 
 ## schedules
  * GET / api / schedules - show all schedules of a user
