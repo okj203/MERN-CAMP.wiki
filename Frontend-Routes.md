@@ -25,7 +25,4 @@ The routes listed below will render within main content.
 * /modules/:moduleId
   * ModuleComponent
 * /schedule
-  * ImageUploadForm
-* /pins/:pinID
-  * PinShow
   
