@@ -8,15 +8,17 @@ Modules include videos, homework, and flash cards. After completing a module stu
 * Users can preview the site with the demo account
 * Certain features are restricted without logging in
 
-### 3. Lessons (modules & videos)
+### 3. Dashboard
+
+### 4. Lessons (modules & videos)
 * Logged in users can create lessons ("camp leaders") and/or sign up for courses ("campers")
 
-### 4. Schedules
+### 5. Schedules
 * Logged in users can create schedules 
 
-### 5. Search and/or dropdown to find tutors/students
+### 6. Teachers index & Show
 
-### 6. Reviews 
+### 7. Reviews 
 * Logged in users can write reviews on tutors (camp leaders)
 
-### 7. Production README 
+### 8. Production README 
