@@ -10,15 +10,18 @@ Modules include videos, homework, and flash cards. After completing a module stu
 
 ### 3. Dashboard
 
+
 ### 4. Lessons (modules & videos)
 * Logged in users can create lessons ("camp leaders") and/or sign up for courses ("campers")
 
 ### 5. Schedules
 * Logged in users can create schedules 
 
-### 6. Teachers index & Show
+### 6. Teachers index & Profile
+* Index page displays all CAMP teachers 
+* Profile page shows teacher information with calendar 
 
 ### 7. Reviews 
-* Logged in users can write reviews on tutors (camp leaders)
+* Logged in users can write reviews for teachers (camp leaders)
 
 ### 8. Production README 
